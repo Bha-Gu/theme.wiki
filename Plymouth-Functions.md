@@ -75,6 +75,101 @@ Usage:-
 
 `new_status` stores the name of last component to initialize.
 
+## `SetDisplayNormalFunction();`
+
+Takes in 0 inputs,
+
+Execute at normal boot.
+
+Usage:-
+> `fun disp_norm_callback(){ /*Desired code here*/ }`
+>
+> `SetDisplayNormalFunction(disp_norm_callback);`
+
+## `SetDisplayPasswordFunction();`
+
+Takes in 2 inputs,
+
+Execute when boot ask for password say for disk encryption.
+
+Usage:-
+> `fun disp_pswd_callback(prompt, bullets){ /*Desired code here*/ }`
+>
+> `SetDisplayPasswordFunction(disp_pswd_callback);`
+
+`prompt` stores the text that prompts for password
+
+`bullet` is a number that does somthing  `Incomplete`
+
+## `SetDisplayQuestionFunction();`
+
+Takes in 2 inputs,
+
+Execute when boot asks a quetion.
+
+Usage:-
+> `fun disp_question_callback(prompt, entry_text){ /*Desired code here*/ }`
+>
+> `SetDisplayQuestionFunction(disp_question_callback);`
+
+`prompt` stores the text that prompts the question
+
+`entry_text` is the text that does something  `Incomplete`
+
+## `SetDisplayPromptFunction();`
+
+Takes in 3 inputs,
+
+Execute when boot prompts an answer that may be kept a secret.
+
+Usage:-
+> `fun disp_prompt_callback(prompt, entry_text, is_secret){ /*Desired code here*/ }`
+>
+> `SetDisplayPromptFunction(disp_prompt_callback);`
+
+`prompt` stores the text that prompts the question
+
+`entry_text` is the text that does something  `Incomplete`
+
+`is_secret` is true/false variable dictating whether the answer is secret `Incomplete`
+
+## `SetValidateInputFunction();`
+
+Takes in 2 inputs,
+
+Execute some-when. `incomplete`
+
+Usage:-
+> `fun validate_input_callback(entry_text, add_text){ /*Desired code here*/ }`
+>
+> `SetValidateInputFunction(validate_input_callback);`
+
+`entry_text & add_text` are the text that do something  `Incomplete`
+
+## `SetDisplayMessageFunction();`
 
 
 
+## `SetHideMessageFunction();`
+
+## `SetQuitFunction();`
+
+## `GetMode();`
+
+Takes 0 input,
+
+Returns a text that stores the display mode that can be 
+
+1. "boot"
+
+2. "shutdown"
+
+3. "reboot"
+
+4. "updates"
+
+5. "system-upgrade"
+
+6. "firmware-upgrade"
+
+7. "unknown"
