@@ -189,8 +189,4 @@ Usage:-
 
 or 
 
-`if (Plymouth.GetMode() == "boot"){
-
-    Desired Code Here
-
-}`
+`if (Plymouth.GetMode() == "boot"){  /-Desired Code Here-/  }`
